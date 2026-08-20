@@ -1,6 +1,6 @@
 import path from "node:path";
 import dotenv from "dotenv";
-import { PrismaClient } from "../generated/prisma/client.js";
+import { PrismaClient } from "../generated/prisma/client/client.js";
 import { PrismaPg } from "@prisma/adapter-pg";
 
 dotenv.config({ path: path.resolve(process.cwd(), "../../packages/prisma/.env") });
