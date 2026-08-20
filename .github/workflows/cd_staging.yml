@@ -15,7 +15,7 @@ jobs:
           echo "${{ secrets.SSH_PRIVATE_KEY }}" > ~/ssh_key
           chmod 600 ~/ssh_key
           ssh -o StrictHostKeyChecking=no -i ~/ssh_key ubuntu@44.201.53.136 << 'EOF'
-            cd week-25-ci-next-app/ && git pull
+            cd dev_week1/ && git pull
             pnpm install
             pnpm run build
             pm2 restart FE-server
